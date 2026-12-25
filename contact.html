@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link rel="stylesheet" href="contact.css">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar">
+            <p class="nav-brand">Bullying Support Hub</p>
+            <div class="nav-links">
+                <a href="index.html" class="active">Home</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                <a href="types of bullying.html">Learn more</a>
+        </nav>
+    </header>
+    <main class="contact-page">
+        <form class="contact-form-card" id="contact-form">
+            <h1>Contact Us</h1>
+
+            <div id="sent-banner" class="sent-banner" role="status" aria-live="polite" hidden>
+                Message sent!
+            </div>
+
+            <fieldset class="name-group">
+                <legend>Name <span class="req">*</span></legend>
+                <div class="name-row">
+                    <div class="field-box">
+                        <input type="text" id="first-name" name="firstName" required />
+                        <label for="first-name" class="sub-label">First</label>
+                    </div>
+                    <div class="field-box">
+                        <input type="text" id="last-name" name="lastName" required />
+                        <label for="last-name" class="sub-label">Last</label>
+                    </div>
+                </div>
+            </fieldset>
+
+            <div class="field-box">
+                <label for="email">Email <span class="req">*</span></label>
+                <input type="email" id="email" name="email" required />
+            </div>
+
+            <div class="field-box">
+                <label for="message">Leave us a few words <span class="req">*</span></label>
+                <textarea id="message" name="message" rows="4" required></textarea>
+            </div>
+
+            <button type="submit" class="submit-btn">SUBMIT</button>
+        </form>
+    </main>
+
+    <footer>
+        <p>Ⓒ 2026 Bullying Support Hub. All Rights Reserved</p>
+        <p>Designed by Karma Phuntsho</p>
+    </footer>
+
+    <script>
+        const form = document.getElementById("contact-form");
+        const banner = document.getElementById("sent-banner");
+
+        form.addEventListener("submit", (e) => {
+            e.preventDefault();
+            banner.hidden = false;
+            form.reset();
+        });
+    </script>

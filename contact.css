@@ -1,0 +1,245 @@
+* {
+
+    box-sizing: border-box;
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #f8fafc;
+    color: #1e293b;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.6;
+}
+
+body {
+    background-image: radial-gradient(circle at 50% -10%, rgba(245, 158, 11, 0.14), transparent 45%);
+    background-color: #f8fafc;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    background-color: #ffffff;
+    border-bottom: 1px solid #e2e8f0;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    box-shadow: 0 2px 12px rgba(15, 23, 42, 0.05);
+}
+
+.navbar {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 14px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.nav-brand {
+    margin: 0;
+    font-size: 1.2rem;
+    font-weight: 800;
+    color: #0f172a;
+    letter-spacing: -0.01em;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.nav-links a {
+    color: #475569;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 8px 14px;
+    border-radius: 8px;
+    transition: color 0.15s ease, background-color 0.15s ease;
+}
+
+.nav-links a:hover {
+    color: #b45309;
+    background-color: #fef3c7;
+}
+
+.nav-links a.active {
+    color: #475569;
+    background-color: transparent;
+}
+
+.nav-links a.active:hover {
+    color: #b45309;
+    background-color: #fef3c7;
+}
+
+.contact-page {
+    width: 100%;
+    max-width: 1060px;
+    margin: 0 auto;
+    padding: 48px 20px 32px;
+    flex: 1;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+}
+
+.contact-form-card {
+    width: 100%;
+    max-width: 660px;
+    background-image: linear-gradient(135deg, #ffffff 0%, #fffbeb 100%);
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-top: 5px solid #0d9488;
+    border-radius: 16px;
+    padding: 38px 34px;
+    box-shadow: 0 12px 30px rgba(15, 23, 42, 0.06);
+}
+
+.contact-form-card h1 {
+    margin: 0 0 22px;
+    font-size: 2.1rem;
+    font-weight: 800;
+    color: #0f172a;
+    line-height: 1.2;
+}
+
+.sent-banner {
+    background-color: #ecfdf5;
+    border: 1px solid #0d9488;
+    border-left: 5px solid #0d9488;
+    color: #0f766e;
+    font-weight: 700;
+    padding: 12px 16px;
+    border-radius: 10px;
+    margin-bottom: 22px;
+}
+
+.name-group {
+    border: none;
+    margin: 0 0 18px;
+    padding: 0;
+}
+
+.name-group legend,
+.field-box>label {
+    display: block;
+    font-size: 0.96rem;
+    font-weight: 700;
+    color: #0f172a;
+    margin-bottom: 8px;
+    padding: 0;
+}
+
+.req {
+    color: #d97706;
+    font-weight: 800;
+}
+
+.name-row {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.field-box {
+    margin-bottom: 20px;
+}
+
+.field-box input,
+.field-box textarea {
+    width: 100%;
+    background-color: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    padding: 12px 14px;
+    font-family: inherit;
+    font-size: 1rem;
+    color: #0f172a;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.field-box textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.field-box input:focus,
+.field-box textarea:focus {
+    outline: none;
+    border-color: #f59e0b;
+    box-shadow: 0 0 0 4px rgba(245, 158, 11, 0.18);
+}
+
+.sub-label {
+    display: block;
+    margin-top: 6px;
+    font-size: 0.84rem;
+    font-weight: 600;
+    color: #64748b;
+}
+
+.submit-btn {
+    width: 100%;
+    background-image: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+    background-color: #f59e0b;
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    padding: 14px 22px;
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: 800;
+    letter-spacing: 0.06em;
+    cursor: pointer;
+    box-shadow: 0 8px 18px rgba(217, 119, 6, 0.25);
+    transition: transform 0.15s ease, box-shadow 0.15s ease, filter 0.15s ease;
+}
+
+.submit-btn:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.04);
+    box-shadow: 0 12px 24px rgba(217, 119, 6, 0.32);
+}
+
+.submit-btn:active {
+    transform: translateY(0);
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+    outline: 2px solid #f59e0b;
+    outline-offset: 3px;
+}
+
+footer {
+    margin-top: 64px;
+    padding: 26px 20px;
+    background-image: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+    background-color: #0f172a;
+    border-top: 4px solid #f59e0b;
+    color: #f8fafc;
+    text-align: center;
+    font-size: 0.92rem;
+    line-height: 1.6;
+}
+
+footer p {
+    margin: 0;
+}
+
+footer p+p {
+    margin-top: 6px;
+    color: #fbbf24;
+    font-size: 0.86rem;
+    font-weight: 500;
+}
